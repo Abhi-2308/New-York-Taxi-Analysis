@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# hidden mac file
+.DS_Store
+
+# data file
+*.csv
